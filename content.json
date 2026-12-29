@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-09-24",
-  "banners": [],
+  "updatedAt": "2026-12-30",
+  "banners": [
+    {
+      "id": "b-2027-exam",
+      "title": "2027년 실기, 같이 준비해요",
+      "body": "탭하면 큐넷 조주기능사 시험 일정을 볼 수 있어요",
+      "url": "https://www.q-net.or.kr/crf005.do?id=crf00503&jmCd=7916",
+      "start": "2026-12-30",
+      "end": "2027-03-31"
+    }
+  ],
   "notice": null,
   "shopItems": [],
   "settings": {}
