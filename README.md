@@ -18,6 +18,9 @@ GitHub에서 `content.json` → 연필 아이콘 → 고치고 → Commit change
 - `updatedAt`: 고칠 때마다 날짜로 바꿔주세요 (기록용)
 - `banners`: 홈 맨 위 카드. `id`(필수, 바꾸면 닫은 사람에게도 다시 보임) · `title`(필수) · `body` · `url`(https만) · `start`/`end`(YYYY-MM-DD, 생략하면 항상)
 - `notice`: 앱을 켜면 뜨는 팝업. 사람마다 `id`당 한 번만. 새 공지는 `id`를 바꾸세요. 없애려면 `null`. `title`·`body`·`button`·`url`·`start`·`end`
+- `legacyOnly: true`: 배너·공지에 넣으면 4.1.x 이하에서만 보이고 4.2.0부터는 숨겨져요 (4.2.0에는 D-day 카드가 있음)
+- `exams` (4.2.0부터): 시험 일정이 바뀌면 여기에 넣어요. 넣으면 앱에 든 일정 대신 이 목록 전체를 써요. 예: `[{"id":"2027-1","name":"2027년 1회","apply":["2027-02-02","2027-02-05"],"exam":["2027-03-13","2027-03-31"],"result":"2027-04-09"}]`
+- `update` (4.2.0부터): `{"recommend": 23, "body": "안내 문구"}`는 버전 코드 23보다 낮으면 한 번 권장. `min`은 그보다 낮으면 앱을 못 쓰게 막으니 치명적 오류일 때만 쓰세요
 - `shopItems`: 실기 준비물 목록. **비워두면(`[]`) 앱에 든 기본 9개를 써요.** 하나라도 넣으면 이 목록으로 전부 대체돼요. `name`·`url`(https 필수, 쿠팡 파트너스 링크)·`desc`·`img`(https 이미지 주소)
 - `settings.interstitialCooldown`: 전면광고 최소 간격(초). 60 이상만 적용, 기본 90
 - `settings.feedAdEvery`: 홈에서 카드 몇 장마다 광고 카드를 넣을지. 5 이상만 적용, 기본 10
